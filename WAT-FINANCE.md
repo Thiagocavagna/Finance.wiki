@@ -4,10 +4,10 @@ Este sistema de finanças é destinado a um único usuário, permitindo o regist
 ## Funcionalidades Principais
 1.Registro de Depósitos
 
--Permite ao usuário registrar depósitos com a data e hora do evento.
+-Permite ao usuário registrar depósitos com a data e hora do evento.<br>
 -Inclui uma justificativa para cada depósito registrado.
 
 2.Registro de Saídas<br>
 
--Permite ao usuário registrar saídas com a data e hora do evento.
+-Permite ao usuário registrar saídas com a data e hora do evento.<br>
 -Inclui uma justificativa para cada saída registrada.
