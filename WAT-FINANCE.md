@@ -1,12 +1,13 @@
 ### Visão Geral
 Este sistema de finanças é destinado a um único usuário, permitindo o registro de depósitos e saídas, juntamente com a hora do evento e uma justificativa. A finalidade é ajudar o usuário a monitorar suas finanças pessoais de maneira organizada e eficiente.
 
-Funcionalidades Principais
-Registro de Depósitos
+## Funcionalidades Principais
+1.Registro de Depósitos
 
 Permite ao usuário registrar depósitos com a data e hora do evento.
 Inclui uma justificativa para cada depósito registrado.
-Registro de Saídas
+
+2.Registro de Saídas
 
 Permite ao usuário registrar saídas com a data e hora do evento.
 Inclui uma justificativa para cada saída registrada.
