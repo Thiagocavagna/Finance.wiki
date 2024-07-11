@@ -1,4 +1,4 @@
-Visão Geral
+### Visão Geral
 Este sistema de finanças é destinado a um único usuário, permitindo o registro de depósitos e saídas, juntamente com a hora do evento e uma justificativa. A finalidade é ajudar o usuário a monitorar suas finanças pessoais de maneira organizada e eficiente.
 
 Funcionalidades Principais
