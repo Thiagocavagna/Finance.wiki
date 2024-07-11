@@ -1,6 +1,6 @@
 ### RF01: Adicionar Depósitos
 
-| **Função**             | Acrescentar novos depósitos na lista do usuário |
+| **Função**             | Acrescentar novos depósitos  |
 |------------------------|--------------------------------------------------|
 | **Descrição**          | O sistema deve salvar as informações do depósito em um arquivo |
 | **Entradas**           | Dados do depósito, sendo eles: <br> > **Valor** <br> > **Data e Hora** <br> > **Justificativa** |
