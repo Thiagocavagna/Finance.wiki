@@ -1,7 +1,7 @@
 | **Função**             | Acrescentar novas saídas na lista do usuário |
 |------------------------|----------------------------------------------|
 | **Descrição**          | O sistema deve salvar as informações da saída em um arquivo |
-| **Entradas**           | Dados da saída, sendo eles: <br> > **Valor** <br> > **Data e Hora** <br> > **Justificativa** |
+| **Entradas**           | Dados do depósito, sendo eles: <br> > **Valor** <br> > **Data e Hora** <br> > **Descrição** <br> > **Categoria**  |
 | **Origem**             | Esses dados deverão ser informados na sequência em que forem pedidos, assim que o usuário selecionar a opção equivalente no menu do terminal |
 | **Saída**              | O sistema informará uma mensagem informando que a saída foi adicionada |
 | **Destino**            | Essa mensagem aparecerá no prompt quando o usuário enviar todos os dados |
