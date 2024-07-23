@@ -1,7 +1,7 @@
 | **Função**             | Consultar todas as transações registradas pelo usuário |
 |------------------------|--------------------------------------------------------|
 | **Descrição**          | O sistema deve permitir que o usuário visualize todas as transações, com a possibilidade de filtrar por data, tipo (depósito ou saída), e justificativa |
-| **Entradas**           | Filtros de consulta, sendo eles: <br> > **Data** <br> > **Tipo (Depósito ou Saída)** <br> > **Justificativa** |
+| **Entradas**           | Filtros de consulta, sendo eles: <br> > **Data** <br> > **Tipo (Depósito ou Saída)** |
 | **Origem**             | Esses dados deverão ser informados na sequência em que forem pedidos, assim que o usuário selecionar a opção equivalente no menu do terminal |
 | **Saída**              | O sistema exibirá a lista de transações filtradas conforme os critérios informados pelo usuário |
 | **Destino**            | A lista de transações será exibida no prompt |
