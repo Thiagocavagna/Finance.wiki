@@ -7,7 +7,6 @@
 ## Segurança
 - **Autenticação**: O sistema deve exigir autenticação de usuário antes de permitir o acesso às funcionalidades.
 - **Criptografia de Dados**: Todos os dados sensíveis devem ser armazenados usando criptografia AES-256.
-- **Backups**: Realizar backups automáticos do banco de dados diariamente.
 
 ## Usabilidade
 - **Interface do Usuário**: A interface deve ser intuitiva e fácil de usar, com menus claros e ações bem definidas.
@@ -18,7 +17,6 @@
 
 ## Manutenibilidade
 - **Código**: O código deve seguir boas práticas de programação, incluindo a utilização de padrões de design e a escrita de testes automatizados.
-- **Logs**: O sistema deve manter logs detalhados de todas as operações para facilitar a manutenção e a resolução de problemas.
 
 ## Confiabilidade
 - **Disponibilidade**: O sistema deve estar disponível 99,9% do tempo durante o horário de operação.
