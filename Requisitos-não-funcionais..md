@@ -11,7 +11,6 @@
 
 ## Usabilidade
 - **Interface do Usuário**: A interface deve ser intuitiva e fácil de usar, com menus claros e ações bem definidas.
-- **Documentação**: O sistema deve incluir uma documentação completa e detalhada para os usuários.
 
 ## Portabilidade
 - **Sistema Operacional**: O sistema deve ser compatível com Windows, macOS e Linux.
