@@ -10,13 +10,6 @@
 | Created     | datetime2(7)  | Não  | Não            | Não               | Data e hora de criação da categoria.            |
 | Updated     | datetime2(7)  | Sim  | Não            | Não               | Data e hora da última atualização da categoria. |
 
-## Tabela: dbo.EFMigrationsHistory
-
-| Campo          | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                                        |
-|----------------|--------------|------|----------------|-------------------|--------------------------------------------------|
-| MigrationID    | nvarchar(150)| Não  | Sim (Exclusivo)| Não               | Identificador único da migração.                 |
-| ProductVersion | nvarchar(32) | Não  | Não            | Não               | Versão do produto associada à migração.          |
-
 ## Tabela: dbo.Transaction
 
 | Campo         | Tipo de Dado  | Nulo | Chave Primária | Chave Estrangeira | Descrição                                           |
