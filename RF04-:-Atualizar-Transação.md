@@ -1,7 +1,7 @@
 | **Função**             | Atualizar Transação                                    |
 |------------------------|--------------------------------------------------------|
 | **Descrição**          | O sistema deve permitir que o usuário atualize as informações de uma transação específica registrada anteriormente. |
-| **Entradas**           | Identificador da transação a ser atualizada, seguido dos novos valores para os campos que o usuário deseja modificar (Data, Tipo, Valor, Justificativa). |
+| **Entradas**           | Valores para os campos que o usuário deseja modificar (Data, Tipo, Valor, Descrição ou Categoria). |
 | **Origem**             | O identificador e os novos valores devem ser informados pelo usuário após selecionar a opção equivalente no menu do terminal. |
 | **Saída**              | Confirmação da atualização da transação. |
 | **Destino**            | A confirmação será exibida no prompt. |
