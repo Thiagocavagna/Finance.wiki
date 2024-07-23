@@ -14,7 +14,7 @@
 
 ## Portabilidade
 - **Sistema Operacional**: O sistema deve ser compatível com Windows, macOS e Linux.
-- **Instalação**: O processo de instalação deve ser simples e rápido, levando no máximo 10 minutos.
+- **Instalação**: O processo de instalação deve ser simples e rápido, levando no máximo 3 minutos.
 
 ## Manutenibilidade
 - **Código**: O código deve seguir boas práticas de programação, incluindo a utilização de padrões de design e a escrita de testes automatizados.
