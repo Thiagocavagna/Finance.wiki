@@ -2,10 +2,10 @@
 |------------------------|--------------------------------------------------------|
 | **Descrição**          | O sistema deve permitir que o usuário atualize as informações de uma transação específica registrada anteriormente. |
 | **Entradas**           | Valores para os campos que o usuário deseja modificar (Data, Tipo, Valor, Descrição ou Categoria). |
-| **Origem**             | O identificador e os novos valores devem ser informados pelo usuário após selecionar a opção equivalente no menu do terminal. |
+| **Origem**             | Os novos valores devem ser informados pelo usuário após clicar no grid para edição. |
 | **Saída**              | Confirmação da atualização da transação. |
-| **Destino**            | A confirmação será exibida no prompt. |
-| **Ação**               | Ao selecionar a opção de Atualizar Transação, no menu principal, o sistema solicitará o identificador da transação a ser atualizada. Após informar o identificador, o sistema solicitará os novos valores para os campos que o usuário deseja modificar. Após informar os novos valores, o sistema exibirá uma mensagem de confirmação, perguntando se o usuário deseja realmente atualizar a transação. Se confirmado, os novos valores serão salvos no sistema e uma mensagem de sucesso será exibida. |
+| **Destino**            | A confirmação será exibida em tela. |
+| **Ação**               | Ao clicar no grid para modificação, o sistema solicitará o dado da coluna clicada. Após informar os novos valores (coluna a coluna) e confirmar (Enter ou deixar a linha), os novos valores serão salvos no sistema e uma mensagem de sucesso será exibida. |
 | **Pré-condição**       | O programa deverá estar em execução, e o usuário deverá ter selecionado a opção equivalente a este requisito. |
 | **Pós-condição**       | As informações da transação serão atualizadas conforme os novos valores fornecidos pelo usuário. |
 | **Efeitos colaterais** | Nenhum. |
