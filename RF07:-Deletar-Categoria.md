@@ -1,3 +1,5 @@
+### Thiago
+
 | **Função**             | Excluir Categoria                                       |
 |------------------------|---------------------------------------------------------|
 | **Descrição**          | O sistema deve permitir que o usuário exclua uma categoria existente, selecionando-a em um ComboBox, clicando em exclur e confirmando a exclusão. |
