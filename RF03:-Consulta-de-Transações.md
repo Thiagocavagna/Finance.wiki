@@ -1,3 +1,5 @@
+### Thiago
+
 | **Função**             | Consultar todas as transações registradas pelo usuário |
 |------------------------|--------------------------------------------------------|
 | **Descrição**          | O sistema deve permitir que o usuário visualize todas as transações, com a possibilidade de filtrar por data, tipo (depósito ou saída), e justificativa |
